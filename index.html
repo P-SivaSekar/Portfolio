@@ -3,26 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a09">
     <title>SivaSekar P | Portfolio</title>
     <meta name="description" content="Professional portfolio of SivaSekar P showcasing skills, projects, achievements, and CTF participations.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=3.3">
+    <link rel="stylesheet" href="style.css?v=4.2">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <!-- Background Elements -->
-    <div class="bg-shape shape-1"></div>
-    <div class="bg-shape shape-2"></div>
-    <div class="bg-shape shape-3"></div>
+    <!-- Prismal Liquid Glass SVG Meniscus Refraction Filter (Chromium progressive enhancement) -->
+    <svg width="0" height="0" style="position:fixed;pointer-events:none;opacity:0;" aria-hidden="true">
+        <defs>
+            <filter id="prismal-lens-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+                <feImage id="prismal-displacement-map" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="dispMap"/>
+                <feDisplacementMap id="prismal-displacement-node" in="SourceGraphic" in2="dispMap" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+        </defs>
+    </svg>
 
-    <!-- Navigation -->
+    <!-- Ambient Warm-Neutral Optical Backdrop -->
+    <div class="prismal-backdrop" aria-hidden="true"></div>
+    <div class="bg-shape shape-1" aria-hidden="true"></div>
+    <div class="bg-shape shape-2" aria-hidden="true"></div>
+    <div class="bg-shape shape-3" aria-hidden="true"></div>
+    <div class="bg-shape shape-4" aria-hidden="true"></div>
+    <div class="prismal-grid-rings" aria-hidden="true"></div>
+    <div class="prismal-noise" aria-hidden="true"></div>
+
+    <!-- Floating iOS Liquid Glass Navigation -->
     <header class="header">
-        <nav class="nav-container">
-            <a href="#" class="logo">Siva<span>Sekar</span></a>
+        <nav class="nav-container header-pill glass-pill" aria-label="Primary Navigation">
+            <a href="#hero" class="logo">Siva<span>Sekar</span></a>
             
             <div class="nav-links">
+                <span class="nav-lens" aria-hidden="true"></span>
                 <a href="#about" class="nav-link">About</a>
                 <a href="#education" class="nav-link">Education</a>
                 <a href="#skills" class="nav-link">Skills</a>
@@ -35,15 +51,15 @@
             </div>
 
             <div class="nav-actions">
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
-                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark theme" title="Switch theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
                 </button>
-                <div class="hamburger">
+                <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </div>
         </nav>
     </header>
@@ -61,9 +77,15 @@
                     <a href="SivaSekar P Resume.pdf" target="_blank" class="btn btn-outline">Download Resume</a>
                 </div>
                 <div class="social-links mt-4">
-                    <a href="https://github.com/P-SivaSekar" class="social-icon" target="_blank"><img src="github.png" alt="GitHub"></a>
-                    <a href="https://linkedin.com/in/sivasekar-p-170167362" class="social-icon" target="_blank"><img src="linkedin.png" alt="LinkedIn"></a>
-                    <a href="https://www.instagram.com/_sivasekar_22_" class="social-icon" target="_blank"><img src="instagram.png" alt="Instagram"></a>
+                    <a href="https://github.com/P-SivaSekar" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/sivasekar-p-170167362" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/_sivasekar_22_" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                    </a>
                 </div>
             </div>
             <div class="hero-image fade-in delay-2">
@@ -80,7 +102,7 @@
             <h2 class="section-title fade-in">About <span>Me</span></h2>
             <div class="about-content fade-in">
                 <div class="glass-card about-card" style="text-align: left;">
-                    <p>I'm P SivaSekar, a experienced B.Tech Information Technology graduate with a strong passion for <strong>Web Development, Cybersecurity, and Problem-Solving</strong>. With hands-on experience in building full-stack applications using the MERN stack and participating in <strong>National-level Capture The Flag (CTF) Competitions</strong>, I thrive in fast-paced and challenging environments.</p>
+                    <p>I'm P SivaSekar, an experienced B.Tech Information Technology graduate with a strong passion for <strong>Web Development, Cybersecurity, and Problem-Solving</strong>. With hands-on experience in building full-stack applications using the MERN stack and participating in <strong>National-level Capture The Flag (CTF) Competitions</strong>, I thrive in fast-paced and challenging environments.</p>
                     <br>
                     <p>My journey has been shaped by a blend of <strong>Academic projects and Real-World Internships</strong>. I enjoy developing scalable, user-friendly applications and exploring ethical hacking techniques to improve digital security. Beyond coding, I am an active Handball and Cricket player, which has strengthened my teamwork, strategy, and discipline.</p>
                     <br>
@@ -315,7 +337,7 @@
             <!-- Project Card: Symphony -->
                 <div class="deck-card glass-card mt-5">
                     <!-- Glow effect -->
-                    <div class="card-glow" style="background: radial-gradient(circle, rgba(139, 92, 246, 0.06) 0%, transparent 60%);"></div>
+                    <div class="card-glow card-glow--quartz"></div>
                     
                     <div class="deck-grid">
                         <!-- Left Pane: Info -->
@@ -379,7 +401,7 @@
                         <!-- Right Pane: App Device -->
                         <div class="deck-visual animate-float">
                             <div class="device-container">
-                                <div class="device-glow" style="background: radial-gradient(circle, rgba(139, 92, 246, 0.12) 0%, transparent 70%);"></div>
+                                <div class="device-glow"></div>
                                 <div class="device-body">
                                     <div class="device-sensor"></div>
                                     <div class="device-speaker"></div>
@@ -398,13 +420,13 @@
                                             <div class="app-branding">
                                                 <img src="symphony_icon.png" alt="Symphony Icon" class="app-avatar">
                                                 <h3>Symphony</h3>
-                                                <span class="app-badge" style="background: rgba(139, 92, 246, 0.12); color: var(--secondary); border: 1px solid rgba(139, 92, 246, 0.2);">Playing</span>
+                                                <span class="app-badge">Playing</span>
                                             </div>
                                             
                                             <!-- Music Mockup Disc Panel -->
                                             <div class="lock-panel" style="margin: 5px 0;">
-                                                <div class="music-disc-wrapper" style="position: relative; width: 80px; height: 80px; border-radius: 50%; background: #111827; border: 4px solid var(--device-border); display: flex; justify-content: center; align-items: center; box-shadow: 0 10px 20px rgba(0,0,0,0.4); animation: discSpin 10s linear infinite;">
-                                                    <div style="width: 24px; height: 24px; border-radius: 50%; background: var(--secondary); border: 2px solid #fff;"></div>
+                                                <div class="music-disc-wrapper" style="position: relative; width: 80px; height: 80px; border-radius: 50%; background: #1c1a17; border: 4px solid var(--device-border); display: flex; justify-content: center; align-items: center; box-shadow: 0 10px 20px rgba(0,0,0,0.4); animation: discSpin 10s linear infinite;">
+                                                    <div style="width: 24px; height: 24px; border-radius: 50%; background: var(--primary); border: 2px solid #fff;"></div>
                                                 </div>
                                                 <span style="font-size: 0.75rem; font-weight: 700; color: var(--device-text); margin-top: 6px; text-align: center; max-width: 150px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Thalapathy Kacheri</span>
                                                 <span style="font-size: 0.6rem; color: var(--device-text-muted);">Anirudh Ravichander</span>
@@ -447,7 +469,7 @@
             <!-- Project Card: QuickCrack -->
                 <div class="deck-card glass-card mt-5">
                     <!-- Glow effect -->
-                    <div class="card-glow" style="background: radial-gradient(circle, rgba(239, 68, 68, 0.06) 0%, transparent 60%);"></div>
+                    <div class="card-glow card-glow--danger"></div>
                     
                     <div class="deck-grid">
                         <!-- Left Pane: Info -->
@@ -462,7 +484,7 @@
                             <p class="deck-desc">
                                 QuickCrack is an advanced, user-friendly password cracking toolkit featuring a Streamlit web portal and desktop application. It performs multi-threaded dictionary and rainbow table cracking for MD5, SHA-1, and SHA-256 hashes, and integrates network utilities to verify WPA2 Wi-Fi handshake files.
                             </p>
-                            <p style="font-size: 0.8rem; opacity: 0.8; color: var(--secondary); margin-top: -10px; margin-bottom: 20px; font-style: italic;">
+                            <p class="deck-note deck-note--accent">
                                 <strong>Note:</strong> As the live platform is hosted on an on-demand cloud server, it may require a brief moment to initialize the secure environment upon your first visit.
                             </p>
                             
@@ -514,7 +536,7 @@
                         <!-- Right Pane: App Device -->
                         <div class="deck-visual animate-float">
                             <div class="device-container">
-                                <div class="device-glow" style="background: radial-gradient(circle, rgba(239, 68, 68, 0.12) 0%, transparent 70%);"></div>
+                                <div class="device-glow device-glow--danger"></div>
                                 <div class="device-body">
                                     <div class="device-sensor"></div>
                                     <div class="device-speaker"></div>
@@ -533,7 +555,7 @@
                                             <div class="app-branding">
                                                 <div class="app-avatar" style="background: linear-gradient(135deg, #ef4444, #991b1b); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.6rem; box-shadow: 0 8px 20px rgba(239, 68, 68, 0.3);">🔐</div>
                                                 <h3>QuickCrack</h3>
-                                                <span class="app-badge" style="background: rgba(239, 68, 68, 0.12); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2);">Cracked</span>
+                                                <span class="app-badge app-badge--danger">Cracked</span>
                                             </div>
                                             
                                             <!-- Cracker Interface Panel -->
@@ -772,9 +794,15 @@
                         </div>
                     </div>
                     <div class="social-links mt-4">
-                        <a href="https://github.com/P-SivaSekar" class="social-icon" target="_blank"><img src="github.png" alt="GitHub"></a>
-                        <a href="https://linkedin.com/in/sivasekar-p-170167362" class="social-icon" target="_blank"><img src="linkedin.png" alt="LinkedIn"></a>
-                        <a href="https://instagram.com/sivasekar.p" class="social-icon insta-icon" target="_blank"><img src="https://img.icons8.com/color/48/000000/instagram-new--v1.png" alt="Instagram"></a>
+                        <a href="https://github.com/P-SivaSekar" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                        </a>
+                        <a href="https://linkedin.com/in/sivasekar-p-170167362" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/sivasekar.p" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -786,7 +814,7 @@
         <p>&copy; <span id="year"></span> SivaSekar P | All Rights Reserved</p>
     </footer>
 
-    <script src="main.js"></script>
+    <script src="main.js?v=4.0"></script>
     <!-- Lightbox Modal -->
     <div id="lightbox" class="lightbox">
         <span class="lightbox-close">&times;</span>
